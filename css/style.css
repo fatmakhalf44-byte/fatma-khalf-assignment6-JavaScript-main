@@ -1,0 +1,102 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: white;
+  font-weight: 600;
+}
+.normal-text{
+  font-weight: 400;
+}
+/* start main heading */
+main{
+  min-height: 100vh;
+  background-image:url(../images/sky.png);
+  background-position: center;
+  background-size: cover;
+}
+main::after{
+  content: "";
+  width: 100%;
+  min-height: 100vh;
+  position: absolute;
+  background: rgba(0, 0, 0, 0.16);
+  backdrop-filter: blur(15px);
+}
+/* end main heading */
+/* start weather box */
+.weather-box{
+  width: 350px;
+  height: 600px;
+  background: linear-gradient(to top,rgba(0, 0, 0, 0.16),rgba(255, 255, 255, 0.2));
+  border-radius: 13px;
+  z-index: 99;
+  backdrop-filter: blur(100px);
+  padding: 20px;
+}
+/* end weather box */
+/* start search input */
+.city-input{
+  width: 100%;
+  padding: 10px 15px;
+  border-radius: 30px;
+  border: 3px solid transparent;
+  outline: none;
+  background: rgba(0, 0, 0, 0.16);
+  transition: 0.5s border;
+  padding-right: 45px;
+}
+.city-input:focus{
+  border: 3px solid rgba(0, 0, 0, 0.16);
+}
+.city-input::placeholder{
+  color: white;
+}
+.search-icon{
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: white;
+  cursor: pointer;
+}
+/* end search input */
+/* start weather condition */
+.weather-summary img{
+  width: 120px;
+  height: 120px;
+}
+/* end weather condition */
+/* start forecast container */
+.forecast-container{
+  overflow: auto;
+  padding-bottom: 15px;
+}
+.forecast-container::-webkit-scrollbar{
+  height: 8px;
+}
+.forecast-container::-webkit-scrollbar-thumb{
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 99px;
+}
+.forecast-box{
+  min-width: 70px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 10px;
+}
+.forecast-img{
+  width: 35px;
+  height: 35px;
+}
+/* end forecast container */
+/* start search message */
+.section-message{
+  margin-top: 15%;
+  gap: 15px;
+}
+.section-message img{
+  height: 200px;
+  width: fit-content;
+}
+/* end search message */

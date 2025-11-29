@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather</title>
+  <!-- bootstrap link -->
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <!-- font awesome -->
+  <link rel="stylesheet" href="css/all.min.css">
+  <!-- css link -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<main class="d-flex justify-content-center align-items-center">
+  <div class="weather-box d-flex flex-column gap-4">
+    <header>
+    <div class="weather-box-input position-relative mb-3">
+      <input class="city-input" type="text" placeholder="Search for city">
+      <i class="search-icon fa-solid fa-magnifying-glass"></i>
+    </div>
+    </header>
+    <section class="weather-info row gap-4 d-none">
+        <div class="location d-flex justify-content-between align-items-center">
+          <div class="location-info d-flex align-items-center">
+            <i class="fa-solid fa-location-dot fs-4 pb-1 me-2"></i>
+            <h4 id="country-name">Egypt</h4>
+          </div>
+          <h5 class="date normal-text">09 Sep</h5>
+      </div>
+      <div class="weather-summary d-flex justify-content-between align-items-center">
+        <img class="weather-img" src="images/assets/weather/clouds.svg" alt="clouds">
+        <div class="weather-temp">
+          <h1 id="city-temp">29°C</h1>
+          <h3 id="city-condition"class="normal-text" >Clouds</h3>
+        </div>
+      </div>
+      <div class="weather-conditions d-flex justify-content-between align-items-center">
+        <div class="weather-condition-info">
+          <div class="condition-box d-flex align-items-center gap-3">
+            <i class="fa-solid fa-droplet fs-4"></i>
+            <div class="condition-info">
+              <h5 class="normal-text">Humidity</h5>
+              <h5 class="humidity-value">55%</h5>
+            </div>
+          </div>
+        </div>
+        <div class="weather-conditions-info">
+          <div class="condition-box d-flex align-items-center gap-3">
+            <i class="fa-solid fa-wind fs-4"></i>
+            <div class="condition-info">
+              <h5 class="normal-text">Wind Speed</h5>
+              <h5 class="wind-value">2M/H</h5>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="forecast-container d-flex gap-3">
+        <div class="forecast-box d-flex flex-column align-items-center gap-1">
+          <h5 class="forecast-date normal-text">05 Aug</h5>
+          <img src="images/assets/weather/thunderstorm.svg"class="forecast-img">
+          <h5 class="forecast-temp">29°C</h5>
+        </div>
+        <div class="forecast-box d-flex flex-column align-items-center gap-1">
+          <h5 class="forecast-date normal-text">05 Aug</h5>
+          <img src="images/assets/weather/thunderstorm.svg"class="forecast-img">
+          <h5 class="forecast-temp">29°C</h5>
+        </div>
+        <div class="forecast-box d-flex flex-column align-items-center gap-1">
+          <h5 class="forecast-date normal-text">05 Aug</h5>
+          <img src="images/assets/weather/thunderstorm.svg"class="forecast-img">
+          <h5 class="forecast-temp">29°C</h5>
+        </div>
+        <div class="forecast-box d-flex flex-column align-items-center gap-1">
+          <h5 class="forecast-date normal-text">05 Aug</h5>
+          <img src="images/assets/weather/thunderstorm.svg"class="forecast-img">
+          <h5 class="forecast-temp">29°C</h5>
+        </div>
+        <div class="forecast-box d-flex flex-column align-items-center gap-1">
+          <h5 class="forecast-date normal-text">05 Aug</h5>
+          <img src="images/assets/weather/thunderstorm.svg"class="forecast-img">
+          <h5 class="forecast-temp">29°C</h5>
+        </div>
+      </div>
+    </section>
+    <section class="section-message search-city d-flex flex-column justify-content-center align-items-center">
+      <img src="images/assets/message/search-city.png" alt="">
+      <div class="text-center">
+        <h1>Search City</h1>
+        <h4 class="normal-text">Find out weather condition of the city</h4>
+      </div>
+    </section>
+    <section class="section-message not-found d-none d-flex flex-column justify-content-center align-items-center">
+      <img src="images/assets/message/not-found.png" alt="">
+      <div class="text-center">
+        <h1>Search City</h1>
+        <h4 class="normal-text">Find out weather condition of the city</h4>
+      </div>
+    </section>
+  </div>
+</main>
+
+  <!-- bootstrap js -->
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <!-- main.js -->
+  <script src="js/main.js"></script>
+</body>
+</html>
